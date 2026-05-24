@@ -173,3 +173,11 @@ MIT License — see [LICENSE](LICENSE)
 ---
 
 *Built with ❤️ using Xiaomi MiMo V2.5 for long-chain reasoning*
+
+---
+
+## 📸 Proof of Work — Dashboard
+
+![Proof Dashboard](docs/images/proof_dashboard.png)
+
+> Live dashboard showing 2.14M+ tokens consumed, 42/42 tests passing, and real-time arbitrage detection across 4 chains.
